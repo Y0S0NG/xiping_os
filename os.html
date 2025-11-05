@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./static/stylesheets/os_style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-image: url(./static/images/os_background.webp);">
+    <div class="headBar">
+        <div style="width: fit-content;">
+            XipingOS
+        </div>
+        <div id="timeElement">
+            2025/11/04
+        </div>
+    </div>
+
+    <div id="welcomeWindow" class="window">
+            <div id="welcomeWindowHandle" class="windowHandle";>
+                <img id="welcomeWindowClose" class="closeWindowBtn" src="./static/images/close.png">
+            </div>
+
+            <div style="border:solid; border-width: thin;background-color: #f2f3f4; padding: 6px;">
+                <img src="./static/images/profile.webp" style="width: 100px; height: 100px;border-radius: 50%; object-fit: cover;">
+                <h2 style="margin: 4px">XipingOS</h2>
+                <p>XipingOS is an operating system that anwers the question: "Who is Xiping?"</p>
+            </div>
+    </div>
+
+<!-- App container -->
+    <div class="desktopAppContainer" style="padding-top: 64px;">
+       
+       <!-- whoIs App -->
+        <div class="desktopApp" id="whoIs">
+            <img class="appImage" src="./static/images/folder.png">
+            <p style="margin: 0px; color: #fff;">whoIs</p>
+        </div>
+       <!-- projects App -->
+        <div class="desktopApp" id="projects">
+            <img class="appImage" src="./static/images/folder.png">
+            <p style="margin: 0px; color: #fff;">projects</p>
+        </div>
+       <!-- contact App -->
+        <div class="desktopApp" id="contact">
+            <img class="appImage" src="./static/images/folder.png">
+            <p style="margin: 0px; color: #fff;">contact</p>
+        </div>
+    </div>
+
+<!-- whoIs App Window -->
+    <div id="whoIsWindow" class="window" style="display: none;">
+            <div id="whoIsWindowHandle" class="windowHandle";>
+                <img id="whoIsWindowClose" class="closeWindowBtn" src="./static/images/close.png">
+            </div>
+
+            <div style="border:solid; border-width: thin;background-color: #f2f3f4; padding: 6px;">
+                <h2 style="margin: 4px">Hi there!</h2>
+                <p>I'm Xiping, you can call me Nick. I come from China and is now a master student at Carnegie Mellon University</p>
+            </div>
+    </div>
+
+    <div id="projectsWindow" class="window" style="display: none;">
+            <div id="projectsWindowHandle" class="windowHandle";>
+                <img id="projectsWindowClose" class="closeWindowBtn" src="./static/images/close.png">
+            </div>
+
+            <div style="border:solid; border-width: thin;background-color: #f2f3f4; padding: 6px;">
+                <h2 style="margin: 4px">Here is some projects that I've done before</h2>
+                <p>LLM Scope: A open-source tool that helps monitor AI API usage!</p>
+            </div>
+    </div>
+
+    <div id="contactWindow" class="window" style="display: none;">
+            <div id="contactWindowHandle" class="windowHandle";>
+                <img id="contactWindowClose" class="closeWindowBtn" src="./static/images/close.png">
+            </div>
+
+            <div style="border:solid; border-width: thin;background-color: #f2f3f4; padding: 6px;">
+                <h2 style="margin: 4px">How you can contact me!</h2>
+                <p>That's a secret!</p>
+            </div>
+    </div>
+
+</body>
+<script src="./static/scripts/script.js"></script>
+</html>
